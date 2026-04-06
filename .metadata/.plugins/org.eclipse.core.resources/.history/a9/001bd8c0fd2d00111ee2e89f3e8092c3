@@ -1,5 +1,0 @@
-package in.finance.kafka.service;
-
-public class RecordEventConsumer {
-
-}

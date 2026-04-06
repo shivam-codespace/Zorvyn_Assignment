@@ -1,5 +1,0 @@
-package in.finance.repository;
-
-public interface UserRepository {
-
-}

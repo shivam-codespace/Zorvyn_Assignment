@@ -1,8 +1,0 @@
-package snippet;
-
-public class Snippet {
-	public static void main(String[] args) {
-		<version>3.0.0</version>
-	}
-}
-
