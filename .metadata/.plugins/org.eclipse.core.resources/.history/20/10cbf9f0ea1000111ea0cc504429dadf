@@ -1,0 +1,70 @@
+package com.weshopify.platform.outbound;
+
+import java.util.Base64;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import org.json.JSONObject;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.http.HttpEntity;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
+
+import com.weshopify.platform.bean.RoleBean;
+
+import org.springframework.http.HttpMethod;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Service
+@Slf4j
+public class WSO2IamRoleMgmtClient {
+
+	@Autowired
+	private RestTemplate restTemplate;
+	
+	@Value("${iamserver.base-url}")
+	private String iam_server_api_base_url;
+	
+	@Value("${iamserver.role-url}")
+	private String role_api_url;
+	
+	@Value("${iamserver.username}")
+	private String iam_username;
+	
+	@Value("${iamserver.password}")
+	private String iam_password;
+
+ 
+	public List<RoleBean> findAllRoles(){
+		log.info("Role API url is:\t" + role_api_url);
+		
+		String admin_credentials = iam_username + ":" + iam_password;
+		log.info("admin credentials are :\t"+admin_credentials);
+		
+		String encodeAdminCredentials = Base64.getEncoder().encodeToString(admin_credentials.getBytes());
+		log.info("admin credentials encoded are :\t"+encodeAdminCredentials);
+		
+ 
+		HttpHeaders headers = new HttpHeaders();
+		headers.add("Authorization","Basic" +encodeAdminCredentials);
+		
+		HttpEntity<String> requestBody = new HttpEntity<>(headers);
+		
+		ResponseEntity<Object> response = restTemplate.exchange(role_api_url, HttpMethod.GET,requestBody, Object.class);
+		log.info("response code of the role api is:\t" + response.getStatusCode().value());
+		
+		if(HttpStatus.OK.value() == response.getStatusCode().value()) {
+			
+			Object responseBody = response.getBody().toString();
+			//JSONObject iamRoleFullresponse = new JSONObject(responseBody);
+			log.info("IAM Role API Response is:\t"+responseBody);
+		}
+		return null;
+	}
+}

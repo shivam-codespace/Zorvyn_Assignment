@@ -1,0 +1,73 @@
+server:
+  port: 1111
+
+spring:
+  application:
+    name: admin-server
+
+  # Admin UI login credentials
+  security:
+    user:
+      name: ${ADMIN_USER:admin}
+      password: ${ADMIN_PASSWORD:admin}
+
+  # Mail notifications for service down/up events (configure for production)
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:www.sharma.117@gmail.com}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  boot:
+    admin:
+      # Notify on service status changes
+      notify:
+        mail:
+          enabled: ${MAIL_NOTIFY_ENABLED:false}
+          to: ${MAIL_NOTIFY_TO:ops-team@weshopify.com}
+          from: ${MAIL_FROM:noreply@weshopify.com}
+      # UI customization
+      ui:
+        title: "Weshopify Admin"
+        brand: "<img src='assets/img/icon-spring-boot-admin.svg'><span>Weshopify</span>"
+
+# Eureka registration
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URI:http://eurekauser:eurekapass@localhost:8761/eureka}
+    fetch-registry: true
+    register-with-eureka: true
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    root: INFO
+    com.weshopify: DEBUG
+    de.codecentric: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/admin-server.log
+
+info:
+  app:
+    name: Weshopify Admin Server
+    version: 1.0.0

@@ -1,0 +1,58 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+
+  # Basic auth to protect Eureka dashboard
+  security:
+    user:
+      name: ${EUREKA_USER:eurekauser}
+      password: ${EUREKA_PASSWORD:eurekapass}
+
+eureka:
+  instance:
+    hostname: ${EUREKA_HOSTNAME:localhost}
+    prefer-ip-address: false
+
+  client:
+    # This IS the registry — don't register with itself
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://${spring.security.user.name}:${spring.security.user.password}@${eureka.instance.hostname}:${server.port}/eureka/
+
+  server:
+    # Wait before evicting instances (prevents flapping on startup)
+    wait-time-in-ms-when-sync-empty: 0
+    # Evict unresponsive instances faster in dev
+    eviction-interval-timer-in-ms: 5000
+    # Enable self-preservation in production (disable in dev for faster cleanup)
+    enable-self-preservation: ${EUREKA_SELF_PRESERVATION:false}
+    renewal-percent-threshold: 0.85
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    root: INFO
+    com.weshopify: DEBUG
+    com.netflix.eureka: WARN
+    com.netflix.discovery: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/eureka-server.log
+
+info:
+  app:
+    name: ArogyaNexa Eureka Server
+    version: 1.0.0

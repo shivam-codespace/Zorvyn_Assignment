@@ -1,0 +1,23 @@
+package in.finance.kafka.service;
+
+ 
+
+import in.finance.constant.AppConstant;
+import in.finance.entities.Record;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.kafka.core.KafkaTemplate;
+import org.springframework.stereotype.Service;
+
+@Service
+public class KafkaProducerService {
+
+    @Autowired
+    private KafkaTemplate<String, Object> kafkaTemplate;
+    
+    @Autowired
+    private AppConstant appConstant;
+
+    public void sendRecordEvent(Record record) {
+        kafkaTemplate.send(appConstant.TOPIC, record);
+    }
+}

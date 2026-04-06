@@ -1,0 +1,3 @@
+spring.application.name=finance-analytics-service
+
+spring.kafka.consumer.properties.spring.json.trusted.packages=in.finance.entities

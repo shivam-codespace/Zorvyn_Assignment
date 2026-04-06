@@ -1,0 +1,5 @@
+package in.finance.kafka.service;
+
+public class KafkaProducerService {
+
+}

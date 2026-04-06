@@ -1,0 +1,198 @@
+2026-03-22T15:58:02.980+05:30  INFO 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Fetching config from server at : http://localhost:8888
+2026-03-22T15:58:03.104+05:30  INFO 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Exception on Url - http://localhost:8888:org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:8888/Service_Registry/default": Connection refused: no further information. Will be trying the next url if available
+2026-03-22T15:58:03.104+05:30  WARN 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Could not locate PropertySource: I/O error on GET request for "http://localhost:8888/Service_Registry/default": Connection refused: no further information
+2026-03-22T15:58:03.110+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T15:58:03.750+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8e8ab208-e1cb-3408-afce-305029bdb2a2
+2026-03-22T15:58:03.988+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8761 (http)
+2026-03-22T15:58:03.997+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-22T15:58:03.997+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-22T15:58:04.038+05:30  INFO 15236 --- [Service_Registry] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 914 ms
+2026-03-22T15:58:04.833+05:30  INFO 15236 --- [Service_Registry] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-22T15:58:04.966+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-22T15:58:06.257+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T15:58:07.522+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T15:58:07.555+05:30  WARN 15236 --- [Service_Registry] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-22T15:58:07.565+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-22T15:58:07.633+05:30  WARN 15236 --- [Service_Registry] [restartedMain] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T15:58:07.645+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-22T15:58:07.690+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SERVICE_REGISTRY with eureka with status UP
+2026-03-22T15:58:07.697+05:30  INFO 15236 --- [Service_Registry] [Thread-15] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-03-22T15:58:07.697+05:30  INFO 15236 --- [Service_Registry] [Thread-15] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-03-22T15:58:07.698+05:30  INFO 15236 --- [Service_Registry] [Thread-15] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-03-22T15:58:07.722+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8761 (http) with context path '/'
+2026-03-22T15:58:07.723+05:30  INFO 15236 --- [Service_Registry] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-03-22T15:58:08.794+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T15:58:08.811+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : Started ServiceRegistryApplication in 8.719 seconds (process running for 9.324)
+2026-03-22T15:58:09.092+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(10)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-22T15:58:09.093+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(10)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-22T15:58:09.094+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(10)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-03-22T15:59:11.553+05:30  INFO 15236 --- [Service_Registry] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-03-22T15:59:11.557+05:30  INFO 15236 --- [Service_Registry] [Thread-1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application SERVICE_REGISTRY with eureka with status DOWN
+2026-03-22T15:59:11.560+05:30  INFO 15236 --- [Service_Registry] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-22T15:59:11.697+05:30  INFO 15236 --- [Service_Registry] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-22T15:59:11.698+05:30  INFO 15236 --- [Service_Registry] [Thread-1] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-03-22T15:59:11.698+05:30  INFO 15236 --- [Service_Registry] [Thread-1] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-03-22T15:59:11.704+05:30  INFO 15236 --- [Service_Registry] [Thread-1] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-22T15:59:11.705+05:30  INFO 15236 --- [Service_Registry] [Thread-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2026-03-22T15:59:13.996+05:30  INFO 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Fetching config from server at : http://localhost:8888
+2026-03-22T15:59:14.009+05:30  INFO 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Exception on Url - http://localhost:8888:org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:8888/Service_Registry/default": Connection refused: no further information. Will be trying the next url if available
+2026-03-22T15:59:14.009+05:30  WARN 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Could not locate PropertySource: I/O error on GET request for "http://localhost:8888/Service_Registry/default": Connection refused: no further information
+2026-03-22T15:59:14.011+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T15:59:14.640+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8e8ab208-e1cb-3408-afce-305029bdb2a2
+2026-03-22T15:59:14.761+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8761 (http)
+2026-03-22T15:59:14.763+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-22T15:59:14.763+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-22T15:59:14.848+05:30  INFO 15236 --- [Service_Registry] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 831 ms
+2026-03-22T15:59:15.314+05:30  INFO 15236 --- [Service_Registry] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-22T15:59:15.456+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-22T15:59:16.796+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T15:59:18.265+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T15:59:18.301+05:30  WARN 15236 --- [Service_Registry] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-22T15:59:18.309+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-22T15:59:18.314+05:30  WARN 15236 --- [Service_Registry] [restartedMain] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T15:59:18.324+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-22T15:59:18.415+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SERVICE_REGISTRY with eureka with status UP
+2026-03-22T15:59:18.418+05:30  INFO 15236 --- [Service_Registry] [Thread-31] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-03-22T15:59:18.418+05:30  INFO 15236 --- [Service_Registry] [Thread-31] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-03-22T15:59:18.418+05:30  INFO 15236 --- [Service_Registry] [Thread-31] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-03-22T15:59:18.424+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8761 (http) with context path '/'
+2026-03-22T15:59:18.427+05:30  INFO 15236 --- [Service_Registry] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-03-22T15:59:18.547+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-22T15:59:18.548+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-22T15:59:18.556+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
+2026-03-22T15:59:19.731+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T15:59:19.754+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : Started ServiceRegistryApplication in 8.001 seconds (process running for 80.267)
+2026-03-22T15:59:19.761+05:30  INFO 15236 --- [Service_Registry] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-03-22T16:09:18.323+05:30  WARN 15236 --- [Service_Registry] [Eureka-PeerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T16:19:18.328+05:30  WARN 15236 --- [Service_Registry] [Eureka-PeerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T16:24:48.452+05:30  INFO 15236 --- [Service_Registry] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 7 class path changes (0 additions, 0 deletions, 7 modifications)
+2026-03-22T16:24:48.454+05:30  INFO 15236 --- [Service_Registry] [Thread-17] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application SERVICE_REGISTRY with eureka with status DOWN
+2026-03-22T16:24:48.456+05:30  INFO 15236 --- [Service_Registry] [Thread-17] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-22T16:24:48.704+05:30  INFO 15236 --- [Service_Registry] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-22T16:24:48.705+05:30  INFO 15236 --- [Service_Registry] [Thread-17] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-03-22T16:24:48.706+05:30  INFO 15236 --- [Service_Registry] [Thread-17] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-03-22T16:24:48.709+05:30  INFO 15236 --- [Service_Registry] [Thread-17] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-22T16:24:48.710+05:30  INFO 15236 --- [Service_Registry] [Thread-17] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2026-03-22T16:24:51.091+05:30  INFO 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Fetching config from server at : http://localhost:8888
+2026-03-22T16:24:51.121+05:30  INFO 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Exception on Url - http://localhost:8888:org.springframework.web.client.ResourceAccessException: I/O error on GET request for "http://localhost:8888/Service_Registry/default": Connection refused: no further information. Will be trying the next url if available
+2026-03-22T16:24:51.122+05:30  WARN 15236 --- [Service_Registry] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Could not locate PropertySource: I/O error on GET request for "http://localhost:8888/Service_Registry/default": Connection refused: no further information
+2026-03-22T16:24:51.125+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T16:24:51.411+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8e8ab208-e1cb-3408-afce-305029bdb2a2
+2026-03-22T16:24:51.462+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8761 (http)
+2026-03-22T16:24:51.464+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-22T16:24:51.464+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-22T16:24:51.502+05:30  INFO 15236 --- [Service_Registry] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 371 ms
+2026-03-22T16:24:51.759+05:30  INFO 15236 --- [Service_Registry] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-22T16:24:51.853+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-22T16:24:53.027+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:24:54.380+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:24:54.393+05:30  WARN 15236 --- [Service_Registry] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-22T16:24:54.396+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-22T16:24:54.400+05:30  WARN 15236 --- [Service_Registry] [restartedMain] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T16:24:54.403+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-22T16:24:54.423+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SERVICE_REGISTRY with eureka with status UP
+2026-03-22T16:24:54.424+05:30  INFO 15236 --- [Service_Registry] [Thread-47] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-03-22T16:24:54.424+05:30  INFO 15236 --- [Service_Registry] [Thread-47] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-03-22T16:24:54.425+05:30  INFO 15236 --- [Service_Registry] [Thread-47] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-03-22T16:24:54.427+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8761 (http) with context path '/'
+2026-03-22T16:24:54.427+05:30  INFO 15236 --- [Service_Registry] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-03-22T16:24:55.517+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:24:55.531+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : Started ServiceRegistryApplication in 6.773 seconds (process running for 1616.043)
+2026-03-22T16:24:55.534+05:30  INFO 15236 --- [Service_Registry] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-03-22T16:24:58.092+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-22T16:24:58.093+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-22T16:24:58.096+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-03-22T16:26:35.907+05:30  INFO 15236 --- [Service_Registry] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2026-03-22T16:26:35.910+05:30  INFO 15236 --- [Service_Registry] [Thread-33] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application SERVICE_REGISTRY with eureka with status DOWN
+2026-03-22T16:26:35.913+05:30  INFO 15236 --- [Service_Registry] [Thread-33] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-22T16:26:36.836+05:30  INFO 15236 --- [Service_Registry] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-22T16:26:36.838+05:30  INFO 15236 --- [Service_Registry] [Thread-33] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-03-22T16:26:36.838+05:30  INFO 15236 --- [Service_Registry] [Thread-33] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-03-22T16:26:36.842+05:30  INFO 15236 --- [Service_Registry] [Thread-33] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-22T16:26:36.843+05:30  INFO 15236 --- [Service_Registry] [Thread-33] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2026-03-22T16:26:39.237+05:30  INFO 15236 --- [eureka-server] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Fetching config from server at : http://localhost:8888
+2026-03-22T16:26:39.288+05:30  WARN 15236 --- [eureka-server] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Could not locate PropertySource: 401  on GET request for "http://localhost:8888/Service_Registry/default": [no body]
+2026-03-22T16:26:39.289+05:30  INFO 15236 --- [eureka-server] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-03-22T16:26:39.572+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8e8ab208-e1cb-3408-afce-305029bdb2a2
+2026-03-22T16:26:39.614+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8761 (http)
+2026-03-22T16:26:39.615+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-22T16:26:39.615+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-22T16:26:39.653+05:30  INFO 15236 --- [eureka-server] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 362 ms
+2026-03-22T16:26:39.833+05:30  INFO 15236 --- [eureka-server] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-22T16:26:39.904+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-22T16:26:41.048+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:26:42.224+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:26:42.249+05:30  WARN 15236 --- [eureka-server] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-22T16:26:42.255+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-22T16:26:42.261+05:30  WARN 15236 --- [eureka-server] [restartedMain] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T16:26:42.267+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-22T16:26:42.303+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SERVICE_REGISTRY with eureka with status UP
+2026-03-22T16:26:42.304+05:30  INFO 15236 --- [eureka-server] [Thread-63] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-03-22T16:26:42.304+05:30  INFO 15236 --- [eureka-server] [Thread-63] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-03-22T16:26:42.304+05:30  INFO 15236 --- [eureka-server] [Thread-63] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-03-22T16:26:42.306+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8761 (http) with context path '/'
+2026-03-22T16:26:42.308+05:30  INFO 15236 --- [eureka-server] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-03-22T16:26:43.418+05:30  INFO 15236 --- [eureka-server] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:26:43.428+05:30  INFO 15236 --- [eureka-server] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : Started ServiceRegistryApplication in 6.53 seconds (process running for 1723.941)
+2026-03-22T16:26:58.727+05:30  INFO 15236 --- [eureka-server] [http-nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-22T16:26:58.728+05:30  INFO 15236 --- [eureka-server] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-22T16:26:58.733+05:30  INFO 15236 --- [eureka-server] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-03-22T16:26:58.930+05:30  WARN 15236 --- [eureka-server] [http-nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: CONFIG_SERVER - Config_Server:8888
+2026-03-22T16:26:58.930+05:30  WARN 15236 --- [eureka-server] [http-nio-8761-exec-2] c.n.eureka.resources.InstanceResource    : Not Found (Renew): CONFIG_SERVER - Config_Server:8888
+2026-03-22T16:27:29.698+05:30  INFO 15236 --- [eureka-server] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-03-22T16:27:29.702+05:30  INFO 15236 --- [eureka-server] [Thread-49] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application SERVICE_REGISTRY with eureka with status DOWN
+2026-03-22T16:27:29.704+05:30  INFO 15236 --- [eureka-server] [Thread-49] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-22T16:27:29.914+05:30  INFO 15236 --- [eureka-server] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-22T16:27:29.916+05:30  INFO 15236 --- [eureka-server] [Thread-49] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-03-22T16:27:29.916+05:30  INFO 15236 --- [eureka-server] [Thread-49] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-03-22T16:27:29.920+05:30  INFO 15236 --- [eureka-server] [Thread-49] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-22T16:27:29.920+05:30  INFO 15236 --- [eureka-server] [Thread-49] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2026-03-22T16:27:32.295+05:30  INFO 15236 --- [eureka-server] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Fetching config from server at : http://localhost:8888
+2026-03-22T16:27:34.190+05:30  INFO 15236 --- [eureka-server] [restartedMain] c.c.c.ConfigServicePropertySourceLocator : Located environment: name=Service_Registry, profiles=[dev], label=null, version=41a11233f1ac6e2edf99f1ad54a4c1a71ffc69da, state=
+2026-03-22T16:27:34.191+05:30  INFO 15236 --- [eureka-server] [restartedMain] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-configClient'}]
+2026-03-22T16:27:34.198+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : The following 1 profile is active: "dev"
+2026-03-22T16:27:34.456+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8e8ab208-e1cb-3408-afce-305029bdb2a2
+2026-03-22T16:27:34.499+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8761 (http)
+2026-03-22T16:27:34.500+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-22T16:27:34.500+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-22T16:27:34.529+05:30  INFO 15236 --- [Service_Registry] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 329 ms
+2026-03-22T16:27:34.681+05:30  INFO 15236 --- [Service_Registry] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-22T16:27:34.758+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-03-22T16:27:35.904+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:27:37.060+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:27:37.084+05:30  WARN 15236 --- [Service_Registry] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-22T16:27:37.091+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-22T16:27:37.095+05:30  WARN 15236 --- [Service_Registry] [restartedMain] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T16:27:37.099+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2026-03-22T16:27:37.124+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application SERVICE_REGISTRY with eureka with status UP
+2026-03-22T16:27:37.125+05:30  INFO 15236 --- [Service_Registry] [Thread-79] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-03-22T16:27:37.126+05:30  INFO 15236 --- [Service_Registry] [Thread-79] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-03-22T16:27:37.126+05:30  INFO 15236 --- [Service_Registry] [Thread-79] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-03-22T16:27:37.128+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8761 (http) with context path '/'
+2026-03-22T16:27:37.129+05:30  INFO 15236 --- [Service_Registry] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-03-22T16:27:38.232+05:30  INFO 15236 --- [Service_Registry] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-03-22T16:27:38.243+05:30  INFO 15236 --- [Service_Registry] [restartedMain] i.arogyanexa.ServiceRegistryApplication  : Started ServiceRegistryApplication in 8.273 seconds (process running for 1778.757)
+2026-03-22T16:27:38.246+05:30  INFO 15236 --- [Service_Registry] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-03-22T16:27:48.588+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-22T16:27:48.588+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-22T16:27:48.593+05:30  INFO 15236 --- [Service_Registry] [http-nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-03-22T16:27:59.408+05:30  WARN 15236 --- [Service_Registry] [http-nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: CONFIG_SERVER - Config_Server:8888
+2026-03-22T16:27:59.408+05:30  WARN 15236 --- [Service_Registry] [http-nio-8761-exec-2] c.n.eureka.resources.InstanceResource    : Not Found (Renew): CONFIG_SERVER - Config_Server:8888
+2026-03-22T16:37:37.099+05:30  WARN 15236 --- [Service_Registry] [Eureka-PeerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T16:47:37.108+05:30  WARN 15236 --- [Service_Registry] [Eureka-PeerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T16:57:37.117+05:30  WARN 15236 --- [Service_Registry] [Eureka-PeerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T20:21:37.782+05:30  WARN 15236 --- [Service_Registry] [Eureka-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: expired lease for CONFIG_SERVER/Config_Server:8888
+2026-03-22T20:21:59.952+05:30  WARN 15236 --- [Service_Registry] [http-nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: CONFIG_SERVER - Config_Server:8888
+2026-03-22T20:21:59.952+05:30  WARN 15236 --- [Service_Registry] [http-nio-8761-exec-8] c.n.eureka.resources.InstanceResource    : Not Found (Renew): CONFIG_SERVER - Config_Server:8888
+2026-03-22T20:26:10.133+05:30  WARN 15236 --- [Service_Registry] [Eureka-PeerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-03-22T21:36:48.664+05:30  WARN 15236 --- [Service_Registry] [Eureka-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: expired lease for CONFIG_SERVER/Config_Server:8888
+2026-03-22T21:37:08.956+05:30  WARN 15236 --- [Service_Registry] [http-nio-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : DS: Registry: lease doesn't exist, registering resource: CONFIG_SERVER - Config_Server:8888
+2026-03-22T21:37:08.956+05:30  WARN 15236 --- [Service_Registry] [http-nio-8761-exec-10] c.n.eureka.resources.InstanceResource    : Not Found (Renew): CONFIG_SERVER - Config_Server:8888
+2026-03-22T21:40:33.446+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(122)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-03-22T21:40:33.450+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(122)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application SERVICE_REGISTRY with eureka with status DOWN
+2026-03-22T21:40:33.453+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(122)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-22T21:40:33.580+05:30  INFO 15236 --- [Service_Registry] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-22T21:40:33.581+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(122)-127.0.0.1] o.s.c.n.e.server.EurekaServerBootstrap   : Shutting down Eureka Server..
+2026-03-22T21:40:33.582+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(122)-127.0.0.1] o.s.c.n.e.server.EurekaServerBootstrap   : Eureka Service is now shutdown...
+2026-03-22T21:40:33.588+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(122)-127.0.0.1] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-03-22T21:40:33.588+05:30  INFO 15236 --- [Service_Registry] [RMI TCP Connection(122)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'

@@ -1,0 +1,13 @@
+package in.finance;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class FinanceNotificationServicApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(FinanceNotificationServicApplication.class, args);
+	}
+
+}

@@ -1,0 +1,11 @@
+package in.finance.constant;
+
+public class AppConstant {
+	
+	private static final String TOPIC = "record-events" ;
+	
+	private static final String GROUP_ID = "group_records" ;
+	
+	private static final String HOST = "localhost:9092" ;
+
+}
